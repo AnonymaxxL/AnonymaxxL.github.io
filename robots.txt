@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://anonymaxxl.github.io/sitemap.xml
+Sitemap: https://anonymaxxl.github.io/tubbish/sitemap.xml
